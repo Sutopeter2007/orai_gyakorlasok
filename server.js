@@ -24,7 +24,9 @@ app.get("/api/bolygok", async (req, res) => {
             ON bolygok.tipus_id = bolygo_tipusok.tipus_id
         `);
 
-        res.status(200).json(eredmeny);
+        res.status(200).json(eredmeny
+        
+        );
 
     } catch (error) {
         res.status(500).json({ hiba: error.message });
